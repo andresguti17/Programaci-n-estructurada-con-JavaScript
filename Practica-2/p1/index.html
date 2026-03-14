@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 1</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <a class="boton-volver" href="../index.html">⬅ Volver</a>
+    <h2>Sistema de Cuentas Bancarias</h2>
+
+    <div id="crear-cuenta">
+        <h3>Crear cuenta</h3>
+        Nombre:
+        <input type="text" id="nombre">
+        <br><br>
+        Clave:
+        <input type="text" id="clave">
+        <br><br>
+        Saldo inicial:
+        <input type="number" id="saldo">
+        <br><br>
+        <button class="boton-accion" onclick="crearCuenta()">Crear cuenta</button>
+        <hr>
+    </div>
+
+    <div id="iniciar-sesion">
+        <h3>Iniciar sesión</h3>
+        Nombre:
+        <input type="text" id="nombre-sesion">
+        <br><br>
+        Clave:
+        <input type="text" id="clave-sesion">
+        <br><br>
+        <button class="boton-accion" onclick="iniciarSesion()">Iniciar sesión</button>
+        <hr>
+    </div>
+
+    <div id="operaciones" style="display: none;">
+        <h3>Operaciones</h3>
+        Monto:
+        <input type="number" id="monto">
+        <br><br>
+        <div style="display: flex; justify-content: left;">
+            <button class="boton-accion" onclick="depositar()">Depositar</button>
+            <button class="boton-accion" onclick="retirar()">Retirar</button>
+            <button class="boton-accion" onclick="consultar()">Consultar saldo</button>
+        </div>
+
+
+        <h3>Resultado:</h3>
+        <p id="resultado"></p>
+        <hr>
+        <br><br>
+        <button class="boton-accion" onclick="cerrarSesion()">Cerrar sesión</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

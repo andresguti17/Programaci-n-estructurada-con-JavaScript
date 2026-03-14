@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 2</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <a class="boton-volver" href="../index.html">⬅ Volver</a>
+    <h2>Inventario de Tienda</h2>
+    <h3>Registrar producto</h3>
+    Nombre:
+    <input type="text" id="nombre">
+    <br><br>
+    Precio:
+    <input type="number" id="precio">
+    <br><br>
+    Cantidad:
+    <input type="number" id="cantidad">
+    <br><br>
+    <button class="boton-accion" onclick="registrarProducto()">Registrar</button>
+    <hr>
+    <h3>Consultar producto</h3>
+    <select id="productos"></select>
+    <br><br>
+    <div style="display: flex; justify-content: left;">
+        <button class="boton-accion" onclick="consultarProducto()">Consultar</button>
+
+        <button class="boton-accion" onclick="calcularInventario()">Valor total inventario</button>
+    </div>
+
+
+    <h3>Resultado:</h3>
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

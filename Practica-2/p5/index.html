@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 5</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <a class="boton-volver" href="../index.html">⬅ Volver</a>
+    <h2>Control de Vehículos</h2>
+    <h3>Registrar vehículo</h3>
+    Nombre del vehículo:
+    <input type="text" id="nombre">
+    <br><br>
+    <button class="boton-accion" onclick="registrarVehiculo()">Registrar</button>
+    <hr>
+    <h3>Control de velocidad</h3>
+    Vehículo:
+    <select id="vehiculos"></select>
+    <br><br>
+    Velocidad:
+    <input type="number" id="velocidad">
+    <br><br>
+    <div style="display: flex; justify-content: left;">
+        <button class="boton-accion" onclick="acelerar()">Aumentar velocidad</button>
+        <button class="boton-accion" onclick="frenar()">Disminuir velocidad</button>
+        <button class="boton-accion" onclick="estado()">Ver estado</button>
+    </div>
+
+
+    <h3>Resultado:</h3>
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

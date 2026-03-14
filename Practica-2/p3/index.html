@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 3</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <a class="boton-volver" href="../index.html">⬅ Volver</a>
+    <h2>Registro de Estudiantes</h2>
+    <h3>Registrar estudiante</h3>
+    Nombre:
+    <input type="text" id="nombre">
+    <br><br>
+    Programa:
+    <input type="text" id="programa">
+    <br><br>
+    Nota final:
+    <input type="number" id="nota">
+    <br><br>
+    <button class="boton-accion" onclick="registrarEstudiante()">Registrar</button>
+    <hr>
+    <h3>Consultar estudiante</h3>
+    <select id="estudiantes"></select>
+    <br><br>
+    <button class="boton-accion" onclick="mostrarEstudiante()">Mostrar información</button>
+    
+    <h3>Resultado:</h3>
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 6</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <a class="boton-volver" href="../index.html">⬅ Volver</a>
+    <h2>Sistema de Biblioteca</h2>
+    <h3>Registrar libro</h3>
+    Título:
+    <input type="text" id="titulo">
+    <br><br>
+    Autor:
+    <input type="text" id="autor">
+    <br><br>
+    <button class="boton-accion" onclick="registrarLibro()">Registrar libro</button>
+    <hr>
+    <h3>Gestión de libros</h3>
+    Libro:
+    <select id="libros"></select>
+    <br><br>
+    <div style="display: flex; justify-content: left;">
+        <button class="boton-accion" onclick="prestarLibro()">Prestar</button>
+        <button class="boton-accion" onclick="devolverLibro()">Devolver</button>
+        <button class="boton-accion" onclick="consultarLibro()">Consultar</button>
+    </div>
+
+    <h3>Resultado:</h3>
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

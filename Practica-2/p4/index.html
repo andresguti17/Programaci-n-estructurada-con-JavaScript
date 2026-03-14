@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 4</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <a class="boton-volver" href="../index.html">⬅ Volver</a>
+    <h2>Carrito de Compras</h2>
+    <h3>Agregar producto</h3>
+    Nombre:
+    <input type="text" id="nombre">
+    <br><br>
+    Precio:
+    <input type="number" id="precio">
+    <br><br>
+    <button class="boton-accion" onclick="agregarProducto()">Agregar</button>
+    <hr>
+    <h3>Productos en el carrito</h3>
+    <select id="listaProductos"></select>
+    <br><br>
+    <div style="display: flex; justify-content: left;">
+        <button class="boton-accion" onclick="eliminarProducto()">Eliminar producto</button>
+        <button class="boton-accion" onclick="verTotal()">Ver total</button>
+    </div>
+
+
+    <h3>Resultado:</h3>
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
