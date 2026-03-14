@@ -29,7 +29,7 @@ let cuentas = [];
 
 function crearCuenta() {
 
-    const nombre = document.getElementById("nombre").value;
+    const nombre = document.getElementById("nombre").value.trim();
     const clave = document.getElementById("clave").value
     const saldo = parseFloat(document.getElementById("saldo").value);
 
@@ -50,7 +50,7 @@ function crearCuenta() {
 
 function iniciarSesion() {
 
-    const nombre = document.getElementById("nombre-sesion").value;
+    const nombre = document.getElementById("nombre-sesion").value.trim();
     const clave = document.getElementById("clave-sesion").value;
 
     cuentas.forEach(cuenta => {

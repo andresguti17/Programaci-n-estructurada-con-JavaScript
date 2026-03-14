@@ -1,5 +1,7 @@
 function agregarTarea() {
-    if (document.getElementById("tarea").value != "") {
+    let validacionTarea = document.getElementById("tarea").value.trim();
+
+    if (validacionTarea != "") {
         const tareas = document.getElementById("tareas");
         const tareaTexto = document.getElementById("tarea").value;
 
